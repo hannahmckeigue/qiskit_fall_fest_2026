@@ -13,7 +13,7 @@
 3. **Execute:** all nine circuits are sent as a single job to the Sampler V2 primitive in Qiskit Runtime.
 4. **Post-process:** the measured counts are plotted next to each other. On real hardware, the gap between the ideal and measured results shows the effect of device noise.
 
-The notebook uses the Aer simulator by default. You can switch to running on an IBM quantum computer.
+The notebook uses the Aer simulator by default. You can switch to running on an IBM quantum computer. The current output in the notebook is from a run on an IBM quantum computer
 
 ## Running it
 
